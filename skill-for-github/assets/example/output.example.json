@@ -1,0 +1,24 @@
+{
+  "case_id": "example-001",
+  "status": "partial",
+  "result": {
+    "title": "Example Paper Title",
+    "authors": "A. Author; B. Author (Example Univ.)",
+    "abstract": "…示例摘要…",
+    "sections": [
+      {"title": "1 Introduction", "level": 1, "page": 1},
+      {"title": "2 Methods", "level": 1, "page": 2}
+    ],
+    "table_1": {"n_rows": 3, "n_cols": 2, "markdown": "| Model | Acc |\n|---|---|\n| A | 0.9 |"}
+  },
+  "sources": {
+    "title": {"page": 1, "bbox": [200, 40, 420, 58]},
+    "table_1": {"page": 3, "locator": "Table 1", "bbox": [80, 200, 520, 300]}
+  },
+  "uncertainty": [
+    {"item": "abstract", "note": "第 1 页摘要右栏部分被水印遮挡，取左栏文字"}
+  ],
+  "changes": [
+    {"step": "阶段2", "action": "第 1 页标题未识别为 heading", "reason": "字号启发漏判，人工标注 kind=title"}
+  ]
+}

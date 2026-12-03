@@ -1,0 +1,11 @@
+{
+  "case_id": "example-001",
+  "output_contract": {
+    "title": "论文标题",
+    "authors": "作者与单位",
+    "abstract": "摘要",
+    "sections": "章节层级",
+    "table_1": "表1结构"
+  },
+  "pdf": "/input/example.pdf"
+}
